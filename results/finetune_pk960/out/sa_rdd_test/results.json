@@ -1,0 +1,64 @@
+{
+  "n_images": 1372,
+  "n_detections": 3675,
+  "baseline": {
+    "reported": 2656,
+    "coverage": 0.7227210884353742,
+    "precision": 0.6679216867469879,
+    "ece_conf": 0.15341141969979216,
+    "aurc_conf": 0.2421041443029722,
+    "realised_utility_if_dropped_counts_as_defer": 2.172517006802721
+  },
+  "self_aware": {
+    "full": {
+      "reported": 1793,
+      "coverage": 0.487891156462585,
+      "precision": 0.7607361963190185,
+      "errors_caught": 0.731875,
+      "deferred_share": 0.5121088435374149,
+      "ece_reliability": 0.07292348247317137,
+      "aurc_reliability": 0.24614356498379636,
+      "realised_utility": 3.6220408163265305
+    },
+    "minus_proto_self": {
+      "reported": 1793,
+      "coverage": 0.487891156462585,
+      "precision": 0.7607361963190185,
+      "errors_caught": 0.731875,
+      "deferred_share": 0.5121088435374149,
+      "ece_reliability": 0.07285974343479436,
+      "aurc_reliability": 0.24480402369389015,
+      "realised_utility": 3.6220408163265305
+    },
+    "minus_entropy": {
+      "reported": 1793,
+      "coverage": 0.487891156462585,
+      "precision": 0.7607361963190185,
+      "errors_caught": 0.731875,
+      "deferred_share": 0.5121088435374149,
+      "ece_reliability": 0.06712670491262482,
+      "aurc_reliability": 0.24488327759619868,
+      "realised_utility": 3.6220408163265305
+    },
+    "minus_surprise": {
+      "reported": 1793,
+      "coverage": 0.487891156462585,
+      "precision": 0.7607361963190185,
+      "errors_caught": 0.731875,
+      "deferred_share": 0.5121088435374149,
+      "ece_reliability": 0.07295164481641414,
+      "aurc_reliability": 0.24538456496637528,
+      "realised_utility": 3.6220408163265305
+    },
+    "minus_analyzer": {
+      "reported": 1793,
+      "coverage": 0.487891156462585,
+      "precision": 0.7607361963190185,
+      "errors_caught": 0.731875,
+      "deferred_share": 0.5121088435374149,
+      "ece_reliability": 0.0736537449305736,
+      "aurc_reliability": 0.24832278670086194,
+      "realised_utility": 3.6220408163265305
+    }
+  }
+}

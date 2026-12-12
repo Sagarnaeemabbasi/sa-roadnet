@@ -1,0 +1,251 @@
+{
+  "relevance": "eigen",
+  "t_clean": 0.40894011736384084,
+  "per_corruption": {
+    "clean": {
+      "n_det": 1185,
+      "share_correct": 0.6362869198312237,
+      "det_0.25": {
+        "coverage": 0.760337552742616,
+        "precision": 0.7413984461709212,
+        "utility": 3.50126582278481
+      },
+      "det_tclean": {
+        "coverage": 0.5240506329113924,
+        "precision": 0.8421900161030595,
+        "utility": 4.686919831223629
+      },
+      "ece_conf": 0.18697231526364758,
+      "sa_A_clean_fit": {
+        "coverage": 0.5324894514767933,
+        "precision": 0.838351822503962,
+        "utility": 4.663291139240506,
+        "ece": 0.06036204832362498,
+        "conf_rank_precision_same_coverage": 0.8367670364500792,
+        "score_rank_precision_same_coverage": 0.838351822503962
+      },
+      "sa_B_corruption_aware": {
+        "coverage": 0.5324894514767933,
+        "precision": 0.838351822503962,
+        "utility": 4.663291139240506,
+        "ece": 0.041331991619411354,
+        "conf_rank_precision_same_coverage": 0.8367670364500792,
+        "score_rank_precision_same_coverage": 0.838351822503962
+      },
+      "signal_auroc": {
+        "conf_mean": 0.796,
+        "entropy": 0.428,
+        "surprise": 0.528,
+        "brightness": 0.508,
+        "blur": 0.508,
+        "relevance": 0.502,
+        "confirmed": 0.627
+      }
+    },
+    "night": {
+      "n_det": 775,
+      "share_correct": 0.5483870967741935,
+      "det_0.25": {
+        "coverage": 0.7070967741935484,
+        "precision": 0.6532846715328468,
+        "utility": 1.9406451612903226
+      },
+      "det_tclean": {
+        "coverage": 0.44903225806451613,
+        "precision": 0.7528735632183908,
+        "utility": 3.4993548387096776
+      },
+      "ece_conf": 0.13837215706225364,
+      "sa_A_clean_fit": {
+        "coverage": 0.4541935483870968,
+        "precision": 0.7613636363636364,
+        "utility": 3.6103225806451613,
+        "ece": 0.0724590985968396,
+        "conf_rank_precision_same_coverage": 0.7528409090909091,
+        "score_rank_precision_same_coverage": 0.7613636363636364
+      },
+      "sa_B_corruption_aware": {
+        "coverage": 0.4541935483870968,
+        "precision": 0.7613636363636364,
+        "utility": 3.6103225806451613,
+        "ece": 0.06376187741066679,
+        "conf_rank_precision_same_coverage": 0.7528409090909091,
+        "score_rank_precision_same_coverage": 0.7613636363636364
+      },
+      "surprise_auroc_vs_clean": 0.928661111111111,
+      "signal_auroc": {
+        "conf_mean": 0.764,
+        "entropy": 0.421,
+        "surprise": 0.415,
+        "brightness": 0.51,
+        "blur": 0.544,
+        "relevance": 0.583,
+        "confirmed": 0.626
+      }
+    },
+    "motion_blur": {
+      "n_det": 89,
+      "share_correct": 0.7303370786516854,
+      "det_0.25": {
+        "coverage": 0.6966292134831461,
+        "precision": 0.7258064516129032,
+        "utility": 2.955056179775281
+      },
+      "det_tclean": {
+        "coverage": 0.3146067415730337,
+        "precision": 0.75,
+        "utility": 2.932584269662921
+      },
+      "ece_conf": 0.37881677321503676,
+      "sa_A_clean_fit": {
+        "coverage": 0.19101123595505617,
+        "precision": 0.7647058823529411,
+        "utility": 2.853932584269663,
+        "ece": 0.27146912397063677,
+        "conf_rank_precision_same_coverage": 0.7647058823529411,
+        "score_rank_precision_same_coverage": 0.7647058823529411
+      },
+      "sa_B_corruption_aware": {
+        "coverage": 0.19101123595505617,
+        "precision": 0.7647058823529411,
+        "utility": 2.853932584269663,
+        "ece": 0.2346038259267651,
+        "conf_rank_precision_same_coverage": 0.7647058823529411,
+        "score_rank_precision_same_coverage": 0.7647058823529411
+      },
+      "surprise_auroc_vs_clean": 0.9755666666666667,
+      "signal_auroc": {
+        "conf_mean": 0.524,
+        "entropy": 0.461,
+        "surprise": 0.526,
+        "brightness": 0.482,
+        "blur": 0.554,
+        "relevance": 0.507,
+        "confirmed": 0.5
+      }
+    },
+    "noise": {
+      "n_det": 686,
+      "share_correct": 0.47230320699708456,
+      "det_0.25": {
+        "coverage": 0.6574344023323615,
+        "precision": 0.5831485587583148,
+        "utility": 0.9154518950437318
+      },
+      "det_tclean": {
+        "coverage": 0.3746355685131195,
+        "precision": 0.6926070038910506,
+        "utility": 2.943148688046647
+      },
+      "ece_conf": 0.09497677263296031,
+      "sa_A_clean_fit": {
+        "coverage": 0.36005830903790087,
+        "precision": 0.7044534412955465,
+        "utility": 3.06268221574344,
+        "ece": 0.1264886262755048,
+        "conf_rank_precision_same_coverage": 0.7004048582995951,
+        "score_rank_precision_same_coverage": 0.7044534412955465
+      },
+      "sa_B_corruption_aware": {
+        "coverage": 0.36005830903790087,
+        "precision": 0.7044534412955465,
+        "utility": 3.06268221574344,
+        "ece": 0.11361849215595654,
+        "conf_rank_precision_same_coverage": 0.7004048582995951,
+        "score_rank_precision_same_coverage": 0.7044534412955465
+      },
+      "surprise_auroc_vs_clean": 0.9402277777777777,
+      "signal_auroc": {
+        "conf_mean": 0.736,
+        "entropy": 0.435,
+        "surprise": 0.375,
+        "brightness": 0.489,
+        "blur": 0.511,
+        "relevance": 0.583,
+        "confirmed": 0.61
+      }
+    },
+    "jpeg": {
+      "n_det": 361,
+      "share_correct": 0.6232686980609419,
+      "det_0.25": {
+        "coverage": 0.6509695290858726,
+        "precision": 0.6851063829787234,
+        "utility": 2.4265927977839334
+      },
+      "det_tclean": {
+        "coverage": 0.34349030470914127,
+        "precision": 0.7903225806451613,
+        "utility": 3.556786703601108
+      },
+      "ece_conf": 0.2650165224339493,
+      "sa_A_clean_fit": {
+        "coverage": 0.3047091412742382,
+        "precision": 0.8363636363636363,
+        "utility": 3.844875346260388,
+        "ece": 0.113804562525372,
+        "conf_rank_precision_same_coverage": 0.8363636363636363,
+        "score_rank_precision_same_coverage": 0.8363636363636363
+      },
+      "sa_B_corruption_aware": {
+        "coverage": 0.3047091412742382,
+        "precision": 0.8363636363636363,
+        "utility": 3.844875346260388,
+        "ece": 0.09869784714994266,
+        "conf_rank_precision_same_coverage": 0.8363636363636363,
+        "score_rank_precision_same_coverage": 0.8363636363636363
+      },
+      "surprise_auroc_vs_clean": 0.868388888888889,
+      "signal_auroc": {
+        "conf_mean": 0.687,
+        "entropy": 0.433,
+        "surprise": 0.593,
+        "brightness": 0.516,
+        "blur": 0.424,
+        "relevance": 0.514,
+        "confirmed": 0.564
+      }
+    },
+    "haze": {
+      "n_det": 987,
+      "share_correct": 0.6585612968591692,
+      "det_0.25": {
+        "coverage": 0.7284701114488349,
+        "precision": 0.741307371349096,
+        "utility": 3.4224924012158056
+      },
+      "det_tclean": {
+        "coverage": 0.47112462006079026,
+        "precision": 0.843010752688172,
+        "utility": 4.454913880445796
+      },
+      "ece_conf": 0.24399055892331742,
+      "sa_A_clean_fit": {
+        "coverage": 0.46605876393110435,
+        "precision": 0.85,
+        "utility": 4.523809523809524,
+        "ece": 0.08420700285546456,
+        "conf_rank_precision_same_coverage": 0.841304347826087,
+        "score_rank_precision_same_coverage": 0.85
+      },
+      "sa_B_corruption_aware": {
+        "coverage": 0.46605876393110435,
+        "precision": 0.85,
+        "utility": 4.523809523809524,
+        "ece": 0.05710821864366021,
+        "conf_rank_precision_same_coverage": 0.841304347826087,
+        "score_rank_precision_same_coverage": 0.85
+      },
+      "surprise_auroc_vs_clean": 0.902275,
+      "signal_auroc": {
+        "conf_mean": 0.75,
+        "entropy": 0.451,
+        "surprise": 0.483,
+        "brightness": 0.518,
+        "blur": 0.493,
+        "relevance": 0.538,
+        "confirmed": 0.603
+      }
+    }
+  }
+}

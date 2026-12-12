@@ -1,0 +1,14 @@
+# Tuned on RDD2022 validation split by scripts/tune.py
+analyzer:
+  relevance_on_target: 0.4
+decision:
+  bn_params: weights/self_assessment_cpts.json
+  conf_bins:
+  - 0.651
+  - 0.482
+  - 0.332
+  - 0.225
+proto_self:
+  blur_threshold: 200.0
+surprise:
+  entropy_high: 0.15

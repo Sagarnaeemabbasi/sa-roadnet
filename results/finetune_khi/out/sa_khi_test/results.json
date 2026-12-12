@@ -1,0 +1,64 @@
+{
+  "n_images": 24,
+  "n_detections": 29,
+  "baseline": {
+    "reported": 18,
+    "coverage": 0.6206896551724138,
+    "precision": 0.05555555555555555,
+    "ece_conf": 0.2308855503797531,
+    "aurc_conf": 0.9051354556205158,
+    "realised_utility_if_dropped_counts_as_defer": -7.0
+  },
+  "self_aware": {
+    "full": {
+      "reported": 0,
+      "coverage": 0.0,
+      "precision": null,
+      "errors_caught": 1.0,
+      "deferred_share": 1.0,
+      "ece_reliability": 0.2709791255680286,
+      "aurc_reliability": 0.9144774329834826,
+      "realised_utility": 3.8620689655172415
+    },
+    "minus_proto_self": {
+      "reported": 0,
+      "coverage": 0.0,
+      "precision": null,
+      "errors_caught": 1.0,
+      "deferred_share": 1.0,
+      "ece_reliability": 0.27162160042621447,
+      "aurc_reliability": 0.9144774329834826,
+      "realised_utility": 3.8620689655172415
+    },
+    "minus_entropy": {
+      "reported": 0,
+      "coverage": 0.0,
+      "precision": null,
+      "errors_caught": 1.0,
+      "deferred_share": 1.0,
+      "ece_reliability": 0.24623166525678417,
+      "aurc_reliability": 0.9144774329834826,
+      "realised_utility": 3.8620689655172415
+    },
+    "minus_surprise": {
+      "reported": 0,
+      "coverage": 0.0,
+      "precision": null,
+      "errors_caught": 1.0,
+      "deferred_share": 1.0,
+      "ece_reliability": 0.2515343220950436,
+      "aurc_reliability": 0.9183088506080036,
+      "realised_utility": 3.8620689655172415
+    },
+    "minus_analyzer": {
+      "reported": 0,
+      "coverage": 0.0,
+      "precision": null,
+      "errors_caught": 1.0,
+      "deferred_share": 1.0,
+      "ece_reliability": 0.2785042727994759,
+      "aurc_reliability": 0.9095438608085311,
+      "realised_utility": 3.8620689655172415
+    }
+  }
+}

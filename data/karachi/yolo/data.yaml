@@ -1,0 +1,5 @@
+path: D:/D Documents/Fast University Masters/First Semester/Advance AI Sir Farukh Shahid/Project/sa-roadnet/data/karachi/yolo
+train: images/train
+val: images/val
+test: images/test
+names: {0: D00, 1: D10, 2: D20, 3: D40}

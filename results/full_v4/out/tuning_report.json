@@ -1,0 +1,31 @@
+{
+  "n_detections": 1962,
+  "default_thresholds": {
+    "reported": 1645,
+    "coverage": 0.8384301732925586,
+    "precision": 0.6492401215805471,
+    "errors_caught": 0.2602564102564103,
+    "deferred_share": 0.16156982670744138,
+    "ece_reliability": 0.20089648473370364,
+    "aurc_reliability": 0.24422112037030191,
+    "realised_utility": 1.5621814475025484
+  },
+  "best_thresholds": {
+    "conf_high": 0.5,
+    "conf_medium": 0.3,
+    "entropy_high": 0.3,
+    "relevance_on_target": 0.4,
+    "blur_threshold": 200.0
+  },
+  "tuned_thresholds_prior_cpts_utility": 2.189092762487258,
+  "tuned_plus_learned_cpts_heldout_half": {
+    "reported": 685,
+    "coverage": 0.6982670744138634,
+    "precision": 0.6978102189781021,
+    "errors_caught": 0.4938875305623472,
+    "deferred_share": 0.30173292558613657,
+    "ece_reliability": 0.13959774095311256,
+    "aurc_reliability": 0.23323207999171205,
+    "realised_utility": 2.7227319062181445
+  }
+}

@@ -1,0 +1,78 @@
+# SA-RoadNet default configuration. Every threshold here is a starting value
+# taken from domain knowledge; tune them on the RDD2022 validation split.
+
+classes: [D00, D10, D20, D40]   # longitudinal, transverse, alligator crack, pothole
+
+detector:
+  weights: weights/best.pt      # fine-tuned YOLOv8 weights (from Kaggle/Colab)
+  imgsz: 640
+  conf: 0.15                    # low on purpose: the BN decides what to report
+  iou: 0.5
+  device: cpu
+  mc_passes: 8                  # Monte Carlo dropout forward passes
+  tta: true                     # also run one test-time-augmented pass
+  match_iou: 0.45               # IoU to match MC-pass boxes to the base box
+  max_det: 30                   # cap detections per frame
+
+video:
+  sample_fps: 2                 # frames analysed per second of video
+  max_frames: null              # set a number to cap long videos while testing
+
+proto_self:                     # Damasio: proto-self (operating state)
+  brightness_low: 60            # mean grey level below this = poor lighting
+  brightness_high: 210          # above this = over-exposed
+  blur_threshold: 100.0         # variance of Laplacian below this = blurry
+  motion_threshold: 12.0        # mean optical-flow magnitude (px) above this = high motion
+
+surprise:                       # Friston: surprise proxies
+  stats_path: weights/feature_stats.npz
+  feature_layer: 9              # YOLOv8 SPPF output
+  mahalanobis_quantile: 0.95    # training-set quantile used as the "high surprise" cut
+  entropy_high: 0.45            # nats; with 10 votes, >=2 disagreeing passes = high
+
+analyzer:                       # CNN analyzers
+  method: eigencam              # eigencam | gradcam
+  layer: 15                     # neck layer used for the CAM (P3 feature map)
+  road_top_fraction: 0.35       # rows above this fraction of height count as off-road
+  relevance_on_target: 0.3      # uniform heat gives 0.25 (window = 4x box area)
+
+decision:                       # Haykin executive / Friston active inference
+  conf_high: 0.5                # mean MC confidence bins for the Confidence node
+  conf_medium: 0.25
+  ablate: []                    # any of: proto_self, entropy, surprise, analyzer, confidence
+  bn_params: outputs/self_assessment_cpts.json   # learned CPTs (written by review import)
+  utilities:                   # U(action | true reliability)
+    Report:  {High: 10, Medium: 2, Low: -15}
+    Recheck: {High: 6, Medium: 5, Low: 1}
+    Defer:   {High: 2, Medium: 3, Low: 4}
+  recheck_window: 2             # neighbouring sampled frames on each side
+  max_rechecks: 1               # after this the system must Report or Defer
+
+aggregation:
+  track_iou: 0.2
+  track_max_gap: 2              # sampled frames a track can go unseen
+
+priority:
+  size_small: 0.01              # box area / frame area thresholds
+  size_large: 0.05
+  persistence_high: 3           # frames seen to count as persistent
+  default_road_class: Unknown   # Main | Secondary | Street | Unknown
+
+privacy:                        # proposal Sec. 12: blur faces / plates before storage
+  enabled: true
+  model: yolov8n.pt             # COCO-pretrained (persons, vehicles)
+  conf: 0.25
+  mode: regions                 # regions (head + plate area) | full (whole person/vehicle)
+  head_fraction: 0.35
+
+coverage:                       # frame-level "was this stretch inspected reliably?"
+  surprise_factor: 1.25         # x training-quantile threshold; = 95th pct of clean RDD2022 val surprise (robust_v1)
+  use_blur: true
+  min_frames: 2                 # consecutive unreliable sampled frames that form a gap
+  max_gap: 1                    # reliable frames allowed inside a gap
+memory:
+  db_path: outputs/memory.sqlite
+
+output:
+  dir: outputs
+  save_heatmaps: true

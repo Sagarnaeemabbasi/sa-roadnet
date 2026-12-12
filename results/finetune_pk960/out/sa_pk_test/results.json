@@ -1,0 +1,64 @@
+{
+  "n_images": 100,
+  "n_detections": 117,
+  "baseline": {
+    "reported": 86,
+    "coverage": 0.7350427350427351,
+    "precision": 0.8837209302325582,
+    "ece_conf": 0.4423485241639309,
+    "aurc_conf": 0.11299605763914093,
+    "realised_utility_if_dropped_counts_as_defer": 5.982905982905983
+  },
+  "self_aware": {
+    "full": {
+      "reported": 51,
+      "coverage": 0.4358974358974359,
+      "precision": 0.9411764705882353,
+      "errors_caught": 0.875,
+      "deferred_share": 0.5641025641025641,
+      "ece_reliability": 0.21023654699420333,
+      "aurc_reliability": 0.08197029670045754,
+      "realised_utility": 5.205128205128205
+    },
+    "minus_proto_self": {
+      "reported": 51,
+      "coverage": 0.4358974358974359,
+      "precision": 0.9411764705882353,
+      "errors_caught": 0.875,
+      "deferred_share": 0.5641025641025641,
+      "ece_reliability": 0.20925215596582192,
+      "aurc_reliability": 0.08092682103019193,
+      "realised_utility": 5.205128205128205
+    },
+    "minus_entropy": {
+      "reported": 51,
+      "coverage": 0.4358974358974359,
+      "precision": 0.9411764705882353,
+      "errors_caught": 0.875,
+      "deferred_share": 0.5641025641025641,
+      "ece_reliability": 0.2201730277383178,
+      "aurc_reliability": 0.08142607204011494,
+      "realised_utility": 5.205128205128205
+    },
+    "minus_surprise": {
+      "reported": 51,
+      "coverage": 0.4358974358974359,
+      "precision": 0.9411764705882353,
+      "errors_caught": 0.875,
+      "deferred_share": 0.5641025641025641,
+      "ece_reliability": 0.22850681942860473,
+      "aurc_reliability": 0.08205194223647379,
+      "realised_utility": 5.205128205128205
+    },
+    "minus_analyzer": {
+      "reported": 51,
+      "coverage": 0.4358974358974359,
+      "precision": 0.9411764705882353,
+      "errors_caught": 0.875,
+      "deferred_share": 0.5641025641025641,
+      "ece_reliability": 0.21532661705204467,
+      "aurc_reliability": 0.08441092567748074,
+      "realised_utility": 5.205128205128205
+    }
+  }
+}

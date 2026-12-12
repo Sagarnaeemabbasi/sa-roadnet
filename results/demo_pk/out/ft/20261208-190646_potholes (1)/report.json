@@ -1,0 +1,168 @@
+{
+  "summary": {
+    "run_id": "20261208-190646_potholes (1)",
+    "video": "/kaggle/input/datasets/sagarabbasi/sa-roadnet-demo/videos/potholes (1).mp4",
+    "frames_analysed": 13,
+    "processing_seconds": 6.0,
+    "damage_items": 2,
+    "reported": 1,
+    "deferred_to_human": 1,
+    "baseline_reports_conf_0.25": 1,
+    "priority_counts": {
+      "High": 1,
+      "Medium": 0,
+      "Low": 0
+    },
+    "frames_poor_lighting": 0,
+    "privacy_regions_blurred": 44,
+    "frames_blurry": 2,
+    "frames_unreliable": 13,
+    "share_reliably_inspected": 0.0,
+    "coverage_gaps": 1,
+    "past_accuracy_by_class": {}
+  },
+  "reported": [
+    {
+      "item_id": "20261208-190646_potholes (1)_0",
+      "track_id": 0,
+      "frame_idx": 30,
+      "time_s": 1.0,
+      "cls": "D40",
+      "damage": "Pothole",
+      "box": [
+        782.2,
+        403.7,
+        1148.2,
+        710.3
+      ],
+      "frames_seen": 11,
+      "lat": null,
+      "lon": null,
+      "action": "Report",
+      "reliability_score": 0.947,
+      "reliability": {
+        "High": 0.993,
+        "Medium": 0.007,
+        "Low": 0.0
+      },
+      "severity": "High",
+      "priority": "High",
+      "priority_score": 0.896,
+      "signals": {
+        "conf": 0.806,
+        "conf_mean": 0.808,
+        "conf_std": 0.018,
+        "entropy": 0.0,
+        "hit_rate": 1.0,
+        "class_probs": {
+          "D40": 1.0
+        },
+        "surprise": 45.69,
+        "relevance": 0.132,
+        "brightness": 141.97,
+        "blur": 425.22,
+        "motion": 1.23
+      },
+      "evidence": {
+        "Lighting": "Good",
+        "Blur": "Sharp",
+        "Motion": "Low",
+        "Confidence": "VeryHigh",
+        "Entropy": "Low",
+        "Surprise": "High",
+        "Relevance": "OffTarget"
+      },
+      "decision_trace": [
+        {
+          "step": "initial",
+          "action": "Report",
+          "reliability_score": 0.947,
+          "expected_utility": {
+            "Report": 9.94,
+            "Recheck": 5.99,
+            "Defer": 2.01
+          }
+        }
+      ],
+      "image": "/tmp/sa/outputs/20261208-190646_potholes (1)/items/track_000.jpg"
+    }
+  ],
+  "review_queue": [
+    {
+      "item_id": "20261208-190646_potholes (1)_1",
+      "track_id": 1,
+      "frame_idx": 45,
+      "time_s": 1.5,
+      "cls": "D40",
+      "damage": "Pothole",
+      "box": [
+        8.6,
+        203.6,
+        767.2,
+        719.3
+      ],
+      "frames_seen": 1,
+      "lat": null,
+      "lon": null,
+      "action": "Defer",
+      "reliability_score": 0.104,
+      "reliability": {
+        "High": 0.0,
+        "Medium": 0.008,
+        "Low": 0.992
+      },
+      "severity": "High",
+      "priority": "Medium",
+      "priority_score": 0.689,
+      "signals": {
+        "conf": 0.183,
+        "conf_mean": 0.137,
+        "conf_std": 0.09,
+        "entropy": 0.611,
+        "hit_rate": 0.667,
+        "class_probs": {
+          "D40": 0.7,
+          "missed": 0.3
+        },
+        "surprise": 45.28,
+        "relevance": 0.35,
+        "brightness": 139.15,
+        "blur": 162.37,
+        "motion": 1.53
+      },
+      "evidence": {
+        "Lighting": "Good",
+        "Blur": "Blurry",
+        "Motion": "Low",
+        "Confidence": "VeryLow",
+        "Entropy": "High",
+        "Surprise": "High",
+        "Relevance": "OnTarget"
+      },
+      "decision_trace": [
+        {
+          "step": "initial",
+          "action": "Defer",
+          "reliability_score": 0.104,
+          "expected_utility": {
+            "Report": -14.85,
+            "Recheck": 1.03,
+            "Defer": 3.99
+          }
+        }
+      ],
+      "image": "/tmp/sa/outputs/20261208-190646_potholes (1)/items/track_001.jpg"
+    }
+  ],
+  "coverage_gaps": [
+    {
+      "start_s": 0.0,
+      "end_s": 6.0,
+      "unreliable_frames": 13,
+      "reasons": {
+        "unfamiliar": 13,
+        "blur": 2
+      }
+    }
+  ]
+}

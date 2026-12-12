@@ -1,0 +1,64 @@
+{
+  "n_images": 1387,
+  "n_detections": 4030,
+  "baseline": {
+    "reported": 2997,
+    "coverage": 0.7436724565756824,
+    "precision": 0.609275942609276,
+    "ece_conf": 0.0730785778379322,
+    "aurc_conf": 0.2890868053681227,
+    "realised_utility_if_dropped_counts_as_defer": 1.088089330024814
+  },
+  "self_aware": {
+    "full": {
+      "reported": 591,
+      "coverage": 0.14665012406947892,
+      "precision": 0.649746192893401,
+      "errors_caught": 0.8956127080181543,
+      "deferred_share": 0.8533498759305211,
+      "ece_reliability": 0.20905155706771433,
+      "aurc_reliability": 0.4722382611806747,
+      "realised_utility": 2.770471464019851
+    },
+    "minus_proto_self": {
+      "reported": 591,
+      "coverage": 0.14665012406947892,
+      "precision": 0.649746192893401,
+      "errors_caught": 0.8956127080181543,
+      "deferred_share": 0.8533498759305211,
+      "ece_reliability": 0.21154559578642881,
+      "aurc_reliability": 0.4743251689390946,
+      "realised_utility": 2.770471464019851
+    },
+    "minus_entropy": {
+      "reported": 582,
+      "coverage": 0.1444168734491315,
+      "precision": 0.6632302405498282,
+      "errors_caught": 0.9011598587997983,
+      "deferred_share": 0.8555831265508684,
+      "ece_reliability": 0.20395190145112682,
+      "aurc_reliability": 0.4804181172453602,
+      "realised_utility": 2.826302729528536
+    },
+    "minus_surprise": {
+      "reported": 747,
+      "coverage": 0.18535980148883374,
+      "precision": 0.7081659973226239,
+      "errors_caught": 0.8900655572365104,
+      "deferred_share": 0.8146401985111662,
+      "ece_reliability": 0.19376390457506196,
+      "aurc_reliability": 0.4781012760036112,
+      "realised_utility": 3.0064516129032257
+    },
+    "minus_analyzer": {
+      "reported": 280,
+      "coverage": 0.06947890818858561,
+      "precision": 0.5571428571428572,
+      "errors_caught": 0.9374684820978316,
+      "deferred_share": 0.9305210918114144,
+      "ece_reliability": 0.1782153303366599,
+      "aurc_reliability": 0.43880500295267644,
+      "realised_utility": 2.7091811414392057
+    }
+  }
+}

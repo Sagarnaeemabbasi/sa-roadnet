@@ -1,0 +1,3 @@
+item_id,action,priority,priority_score,severity,cls,damage,reliability_score,frames_seen,time_s,lat,lon,image
+20261208-190646_potholes (1)_0,Report,High,0.896,High,D40,Pothole,0.947,11,1.0,,,/tmp/sa/outputs/20261208-190646_potholes (1)/items/track_000.jpg
+20261208-190646_potholes (1)_1,Defer,Medium,0.689,High,D40,Pothole,0.104,1,1.5,,,/tmp/sa/outputs/20261208-190646_potholes (1)/items/track_001.jpg

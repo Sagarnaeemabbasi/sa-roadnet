@@ -1,0 +1,31 @@
+{
+ "n_items": 60,
+ "rated": {
+  "system": 60,
+  "Sagar": 60
+ },
+ "pairs": {
+  "system vs Sagar": {
+   "n": 60,
+   "kappa_linear": 0.108,
+   "exact_agreement": 0.4,
+   "confusion_rows_system_cols_Sagar": [
+    [
+     4,
+     4,
+     0
+    ],
+    [
+     14,
+     15,
+     9
+    ],
+    [
+     6,
+     3,
+     5
+    ]
+   ]
+  }
+ }
+}

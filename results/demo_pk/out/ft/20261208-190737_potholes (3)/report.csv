@@ -1,0 +1,36 @@
+item_id,action,priority,priority_score,severity,cls,damage,reliability_score,frames_seen,time_s,lat,lon,image
+20261208-190737_potholes (3)_0,Report,High,0.896,High,D40,Pothole,0.947,10,3.84,,,/tmp/sa/outputs/20261208-190737_potholes (3)/items/track_000.jpg
+20261208-190737_potholes (3)_1,Report,High,0.896,High,D40,Pothole,0.945,8,3.36,,,/tmp/sa/outputs/20261208-190737_potholes (3)/items/track_001.jpg
+20261208-190737_potholes (3)_2,Report,High,0.896,High,D40,Pothole,0.947,7,1.44,,,/tmp/sa/outputs/20261208-190737_potholes (3)/items/track_002.jpg
+20261208-190737_potholes (3)_4,Report,High,0.896,High,D40,Pothole,0.947,4,2.88,,,/tmp/sa/outputs/20261208-190737_potholes (3)/items/track_004.jpg
+20261208-190737_potholes (3)_6,Report,High,0.896,High,D40,Pothole,0.728,5,5.76,,,/tmp/sa/outputs/20261208-190737_potholes (3)/items/track_006.jpg
+20261208-190737_potholes (3)_9,Report,High,0.896,High,D40,Pothole,0.947,13,8.16,,,/tmp/sa/outputs/20261208-190737_potholes (3)/items/track_009.jpg
+20261208-190737_potholes (3)_12,Report,High,0.896,High,D40,Pothole,0.735,3,12.48,,,/tmp/sa/outputs/20261208-190737_potholes (3)/items/track_012.jpg
+20261208-190737_potholes (3)_14,Report,High,0.896,High,D40,Pothole,0.947,15,15.84,,,/tmp/sa/outputs/20261208-190737_potholes (3)/items/track_014.jpg
+20261208-190737_potholes (3)_16,Report,High,0.896,High,D40,Pothole,0.947,12,22.56,,,/tmp/sa/outputs/20261208-190737_potholes (3)/items/track_016.jpg
+20261208-190737_potholes (3)_22,Report,High,0.896,High,D40,Pothole,0.687,6,26.4,,,/tmp/sa/outputs/20261208-190737_potholes (3)/items/track_022.jpg
+20261208-190737_potholes (3)_25,Report,High,0.896,High,D40,Pothole,0.81,9,28.32,,,/tmp/sa/outputs/20261208-190737_potholes (3)/items/track_025.jpg
+20261208-190737_potholes (3)_29,Report,High,0.896,High,D40,Pothole,0.81,19,33.6,,,/tmp/sa/outputs/20261208-190737_potholes (3)/items/track_029.jpg
+20261208-190737_potholes (3)_30,Report,High,0.896,High,D40,Pothole,0.728,6,31.2,,,/tmp/sa/outputs/20261208-190737_potholes (3)/items/track_030.jpg
+20261208-190737_potholes (3)_7,Report,High,0.863,High,D20,Alligator crack,0.81,13,6.24,,,/tmp/sa/outputs/20261208-190737_potholes (3)/items/track_007.jpg
+20261208-190737_potholes (3)_21,Report,High,0.847,High,D40,Pothole,0.728,3,25.92,,,/tmp/sa/outputs/20261208-190737_potholes (3)/items/track_021.jpg
+20261208-190737_potholes (3)_23,Report,High,0.847,High,D40,Pothole,0.81,7,25.44,,,/tmp/sa/outputs/20261208-190737_potholes (3)/items/track_023.jpg
+20261208-190737_potholes (3)_24,Report,High,0.847,High,D40,Pothole,0.728,3,26.88,,,/tmp/sa/outputs/20261208-190737_potholes (3)/items/track_024.jpg
+20261208-190737_potholes (3)_20,Report,Medium,0.646,High,D40,Pothole,0.81,1,24.0,,,/tmp/sa/outputs/20261208-190737_potholes (3)/items/track_020.jpg
+20261208-190737_potholes (3)_3,Defer,Medium,0.689,High,D40,Pothole,0.104,2,0.48,,,/tmp/sa/outputs/20261208-190737_potholes (3)/items/track_003.jpg
+20261208-190737_potholes (3)_5,Defer,Medium,0.646,High,D40,Pothole,0.25,2,3.84,,,/tmp/sa/outputs/20261208-190737_potholes (3)/items/track_005.jpg
+20261208-190737_potholes (3)_8,Defer,Medium,0.646,High,D40,Pothole,0.25,1,6.24,,,/tmp/sa/outputs/20261208-190737_potholes (3)/items/track_008.jpg
+20261208-190737_potholes (3)_10,Defer,Medium,0.646,High,D40,Pothole,0.569,2,7.68,,,/tmp/sa/outputs/20261208-190737_potholes (3)/items/track_010.jpg
+20261208-190737_potholes (3)_11,Defer,Medium,0.646,High,D40,Pothole,0.103,1,10.56,,,/tmp/sa/outputs/20261208-190737_potholes (3)/items/track_011.jpg
+20261208-190737_potholes (3)_13,Defer,High,0.896,High,D40,Pothole,0.569,3,13.92,,,/tmp/sa/outputs/20261208-190737_potholes (3)/items/track_013.jpg
+20261208-190737_potholes (3)_15,Defer,Medium,0.689,High,D40,Pothole,0.103,2,14.88,,,/tmp/sa/outputs/20261208-190737_potholes (3)/items/track_015.jpg
+20261208-190737_potholes (3)_17,Defer,Medium,0.646,High,D40,Pothole,0.569,2,23.52,,,/tmp/sa/outputs/20261208-190737_potholes (3)/items/track_017.jpg
+20261208-190737_potholes (3)_18,Defer,Medium,0.689,High,D40,Pothole,0.569,1,23.52,,,/tmp/sa/outputs/20261208-190737_potholes (3)/items/track_018.jpg
+20261208-190737_potholes (3)_19,Defer,Medium,0.646,High,D40,Pothole,0.569,1,23.52,,,/tmp/sa/outputs/20261208-190737_potholes (3)/items/track_019.jpg
+20261208-190737_potholes (3)_26,Defer,Medium,0.689,High,D40,Pothole,0.527,1,27.84,,,/tmp/sa/outputs/20261208-190737_potholes (3)/items/track_026.jpg
+20261208-190737_potholes (3)_27,Defer,Medium,0.689,High,D40,Pothole,0.104,1,28.8,,,/tmp/sa/outputs/20261208-190737_potholes (3)/items/track_027.jpg
+20261208-190737_potholes (3)_28,Defer,Medium,0.646,High,D40,Pothole,0.569,1,29.76,,,/tmp/sa/outputs/20261208-190737_potholes (3)/items/track_028.jpg
+20261208-190737_potholes (3)_31,Defer,Medium,0.689,High,D40,Pothole,0.103,1,33.6,,,/tmp/sa/outputs/20261208-190737_potholes (3)/items/track_031.jpg
+20261208-190737_potholes (3)_32,Defer,Medium,0.689,High,D40,Pothole,0.104,1,35.04,,,/tmp/sa/outputs/20261208-190737_potholes (3)/items/track_032.jpg
+20261208-190737_potholes (3)_33,Defer,Medium,0.689,High,D40,Pothole,0.103,1,36.0,,,/tmp/sa/outputs/20261208-190737_potholes (3)/items/track_033.jpg
+20261208-190737_potholes (3)_34,Defer,Medium,0.646,High,D40,Pothole,0.268,1,39.84,,,/tmp/sa/outputs/20261208-190737_potholes (3)/items/track_034.jpg

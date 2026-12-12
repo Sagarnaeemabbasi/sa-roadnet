@@ -1,0 +1,85 @@
+[{"stream_name":"stderr","time":7.882432032,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":7.882473353,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":8.814977032,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.815008221,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.815013498,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.815017356,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.394795769,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.394824103,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.39482742,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.394829935,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":10.494798864,"data":"\n"}
+,{"stream_name":"stdout","time":10.494822992,"data":"$ nvidia-smi --query-gpu=name,memory.total --format=csv\n"}
+,{"stream_name":"stdout","time":10.526234086,"data":"name, memory.total [MiB]\n"}
+,{"stream_name":"stdout","time":10.526971091,"data":"Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":10.527642041,"data":"Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":10.531513921,"data":"\n"}
+,{"stream_name":"stdout","time":10.531529805,"data":"$ df -h /kaggle/working /tmp\n"}
+,{"stream_name":"stdout","time":10.537257712,"data":"Filesystem      Size  Used Avail Use% Mounted on\n"}
+,{"stream_name":"stdout","time":10.538160315,"data":"/dev/loop2       20G  136K   20G   1% /kaggle/working\n"}
+,{"stream_name":"stdout","time":10.539124476,"data":"overlay         8.0T  5.6T  2.5T  70% /\n"}
+,{"stream_name":"stdout","time":10.540050027,"data":"\n"}
+,{"stream_name":"stdout","time":10.540065,"data":"$ pip install -q \"ultralytics\u003e=8.3,\u003c9\" pgmpy gpxpy\n"}
+,{"stream_name":"stdout","time":25.270400943,"data":"figshare API unavailable, using known size: HTTP Error 403: Forbidden\n"}
+,{"stream_name":"stdout","time":25.497572263,"data":"attempt 0: 118/13264172619\n"}
+,{"stream_name":"stdout","time":40.863363429,"data":"attempt 1: 118/13264172619\n"}
+,{"stream_name":"stdout","time":56.212287508,"data":"attempt 2: 118/13264172619\n"}
+,{"stream_name":"stdout","time":71.554962438,"data":"attempt 3: 118/13264172619\n"}
+,{"stream_name":"stdout","time":86.893738689,"data":"attempt 4: 118/13264172619\n"}
+,{"stream_name":"stdout","time":102.228114868,"data":"attempt 5: 118/13264172619\n"}
+,{"stream_name":"stdout","time":117.574924033,"data":"attempt 6: 118/13264172619\n"}
+,{"stream_name":"stdout","time":132.918099015,"data":"attempt 7: 118/13264172619\n"}
+,{"stream_name":"stdout","time":148.266752486,"data":"attempt 8: 118/13264172619\n"}
+,{"stream_name":"stdout","time":163.611364276,"data":"attempt 9: 118/13264172619\n"}
+,{"stream_name":"stdout","time":178.986003303,"data":"attempt 10: 118/13264172619\n"}
+,{"stream_name":"stdout","time":194.33068846,"data":"attempt 11: 118/13264172619\n"}
+,{"stream_name":"stdout","time":209.67161913,"data":"attempt 12: 118/13264172619\n"}
+,{"stream_name":"stdout","time":225.031026881,"data":"attempt 13: 118/13264172619\n"}
+,{"stream_name":"stdout","time":240.402543996,"data":"attempt 14: 118/13264172619\n"}
+,{"stream_name":"stdout","time":255.747626639,"data":"attempt 15: 118/13264172619\n"}
+,{"stream_name":"stdout","time":271.08014823,"data":"attempt 16: 118/13264172619\n"}
+,{"stream_name":"stdout","time":286.42280073,"data":"attempt 17: 118/13264172619\n"}
+,{"stream_name":"stdout","time":301.785943862,"data":"attempt 18: 118/13264172619\n"}
+,{"stream_name":"stdout","time":317.127658178,"data":"attempt 19: 118/13264172619\n"}
+,{"stream_name":"stdout","time":332.474851536,"data":"attempt 20: 118/13264172619\n"}
+,{"stream_name":"stdout","time":347.816437523,"data":"attempt 21: 118/13264172619\n"}
+,{"stream_name":"stdout","time":363.172107178,"data":"attempt 22: 118/13264172619\n"}
+,{"stream_name":"stdout","time":378.498668887,"data":"attempt 23: 118/13264172619\n"}
+,{"stream_name":"stdout","time":393.845130524,"data":"attempt 24: 118/13264172619\n"}
+,{"stream_name":"stdout","time":409.188030405,"data":"attempt 25: 118/13264172619\n"}
+,{"stream_name":"stdout","time":424.539565436,"data":"attempt 26: 118/13264172619\n"}
+,{"stream_name":"stdout","time":439.88533734600003,"data":"attempt 27: 118/13264172619\n"}
+,{"stream_name":"stdout","time":455.231569352,"data":"attempt 28: 118/13264172619\n"}
+,{"stream_name":"stdout","time":470.59034925,"data":"attempt 29: 118/13264172619\n"}
+,{"stream_name":"stderr","time":485.93439344,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":485.935082277,"data":"  File \"\u003cstring\u003e\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":485.935104182,"data":"    import sys;import papermill as pm;pm.execute_notebook(\"__notebook__.ipynb\",\"__notebook__.ipynb\",progress_bar=False,log_output=True,stdout_file=sys.stdout,stderr_file=sys.stderr,allow_errors=False,timeout=43200)\n"}
+,{"stream_name":"stderr","time":485.935125141,"data":"                                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":485.935131074,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 131, in execute_notebook\n"}
+,{"stream_name":"stderr","time":485.935136334,"data":"    raise_for_execution_errors(nb, output_path)\n"}
+,{"stream_name":"stderr","time":485.935141146,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":485.935146672,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 251, in raise_for_execution_errors\n"}
+,{"stream_name":"stderr","time":485.935152022,"data":"    raise error\n"}
+,{"stream_name":"stderr","time":485.935156393,"data":"papermill.exceptions.PapermillExecutionError: \n"}
+,{"stream_name":"stderr","time":485.935160822,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":485.935165313,"data":"Exception encountered at \"In [2]\":\n"}
+,{"stream_name":"stderr","time":485.935169801,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":485.93517428,"data":"RuntimeError                              Traceback (most recent call last)\n"}
+,{"stream_name":"stderr","time":485.93517869,"data":"/tmp/ipykernel_24/2850501412.py in \u003ccell line: 0\u003e()\n"}
+,{"stream_name":"stderr","time":485.935192484,"data":"     16     time.sleep(15)\n"}
+,{"stream_name":"stderr","time":485.935196166,"data":"     17 else:\n"}
+,{"stream_name":"stderr","time":485.935205353,"data":"---\u003e 18     raise RuntimeError(\"RDD2022 download incomplete\")\n"}
+,{"stream_name":"stderr","time":485.935208236,"data":"     19 sh(f\"python scripts/extract_rdd2022.py --zip {zp} --out {W}/raw  --tmp {W}\")\n"}
+,{"stream_name":"stderr","time":485.935210768,"data":"     20 os.remove(zp)\n"}
+,{"stream_name":"stderr","time":485.9352131,"data":"\n"}
+,{"stream_name":"stderr","time":485.93521537,"data":"RuntimeError: RDD2022 download incomplete\n"}
+,{"stream_name":"stderr","time":485.93521779,"data":"\n"}
+,{"stream_name":"stderr","time":488.235952791,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":488.235987289,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":488.401443907,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":488.401470382,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":489.211933342,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":489.29058324,"data":"[NbConvertApp] Writing 15596 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":491.859936926,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":492.389456615,"data":"[NbConvertApp] Writing 321301 bytes to __results__.html\n"}
+]

@@ -1,0 +1,4 @@
+item_id,action,priority,priority_score,severity,cls,damage,reliability_score,frames_seen,time_s,lat,lon,image
+20261208-190658_potholes (2)_0,Defer,Medium,0.646,High,D40,Pothole,0.103,1,0.0,,,/tmp/sa/outputs/20261208-190658_potholes (2)/items/track_000.jpg
+20261208-190658_potholes (2)_1,Defer,Medium,0.689,High,D40,Pothole,0.531,1,1.52,,,/tmp/sa/outputs/20261208-190658_potholes (2)/items/track_001.jpg
+20261208-190658_potholes (2)_2,Defer,Medium,0.646,High,D40,Pothole,0.103,1,2.53,,,/tmp/sa/outputs/20261208-190658_potholes (2)/items/track_002.jpg

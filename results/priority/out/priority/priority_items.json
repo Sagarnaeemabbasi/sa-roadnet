@@ -1,0 +1,962 @@
+[
+ {
+  "item": 1,
+  "image": "items/p001.jpg",
+  "source": "Japan_006353.jpg",
+  "cls": "D20",
+  "conf": 0.594,
+  "box_area_frac": 0.3672,
+  "size": "Large",
+  "system_severity": "High",
+  "system_priority": "High",
+  "priority_probs": {
+   "Low": 0.017,
+   "Medium": 0.357,
+   "High": 0.626
+  }
+ },
+ {
+  "item": 2,
+  "image": "items/p002.jpg",
+  "source": "India_003788.jpg",
+  "cls": "D20",
+  "conf": 0.553,
+  "box_area_frac": 0.1441,
+  "size": "Large",
+  "system_severity": "High",
+  "system_priority": "High",
+  "priority_probs": {
+   "Low": 0.017,
+   "Medium": 0.357,
+   "High": 0.626
+  }
+ },
+ {
+  "item": 3,
+  "image": "items/p003.jpg",
+  "source": "Japan_010286.jpg",
+  "cls": "D20",
+  "conf": 0.726,
+  "box_area_frac": 0.1282,
+  "size": "Large",
+  "system_severity": "High",
+  "system_priority": "High",
+  "priority_probs": {
+   "Low": 0.017,
+   "Medium": 0.357,
+   "High": 0.626
+  }
+ },
+ {
+  "item": 4,
+  "image": "items/p004.jpg",
+  "source": "Japan_004539.jpg",
+  "cls": "D00",
+  "conf": 0.383,
+  "box_area_frac": 0.0045,
+  "size": "Small",
+  "system_severity": "Low",
+  "system_priority": "Low",
+  "priority_probs": {
+   "Low": 0.824,
+   "Medium": 0.171,
+   "High": 0.005
+  }
+ },
+ {
+  "item": 5,
+  "image": "items/p005.jpg",
+  "source": "Japan_002615.jpg",
+  "cls": "D20",
+  "conf": 0.45,
+  "box_area_frac": 0.0234,
+  "size": "Medium",
+  "system_severity": "Medium",
+  "system_priority": "Medium",
+  "priority_probs": {
+   "Low": 0.121,
+   "Medium": 0.574,
+   "High": 0.305
+  }
+ },
+ {
+  "item": 6,
+  "image": "items/p006.jpg",
+  "source": "United_States_003863.jpg",
+  "cls": "D10",
+  "conf": 0.373,
+  "box_area_frac": 0.0103,
+  "size": "Medium",
+  "system_severity": "Medium",
+  "system_priority": "Medium",
+  "priority_probs": {
+   "Low": 0.299,
+   "Medium": 0.632,
+   "High": 0.069
+  }
+ },
+ {
+  "item": 7,
+  "image": "items/p007.jpg",
+  "source": "United_States_003710.jpg",
+  "cls": "D20",
+  "conf": 0.635,
+  "box_area_frac": 0.1366,
+  "size": "Large",
+  "system_severity": "High",
+  "system_priority": "High",
+  "priority_probs": {
+   "Low": 0.017,
+   "Medium": 0.357,
+   "High": 0.626
+  }
+ },
+ {
+  "item": 8,
+  "image": "items/p008.jpg",
+  "source": "Japan_006251.jpg",
+  "cls": "D10",
+  "conf": 0.324,
+  "box_area_frac": 0.0561,
+  "size": "Large",
+  "system_severity": "Medium",
+  "system_priority": "Medium",
+  "priority_probs": {
+   "Low": 0.121,
+   "Medium": 0.574,
+   "High": 0.305
+  }
+ },
+ {
+  "item": 9,
+  "image": "items/p009.jpg",
+  "source": "India_002795.jpg",
+  "cls": "D40",
+  "conf": 0.684,
+  "box_area_frac": 0.0028,
+  "size": "Small",
+  "system_severity": "Medium",
+  "system_priority": "Medium",
+  "priority_probs": {
+   "Low": 0.142,
+   "Medium": 0.61,
+   "High": 0.248
+  }
+ },
+ {
+  "item": 10,
+  "image": "items/p010.jpg",
+  "source": "China_Drone_000408.jpg",
+  "cls": "D10",
+  "conf": 0.581,
+  "box_area_frac": 0.0212,
+  "size": "Medium",
+  "system_severity": "Medium",
+  "system_priority": "Medium",
+  "priority_probs": {
+   "Low": 0.299,
+   "Medium": 0.632,
+   "High": 0.069
+  }
+ },
+ {
+  "item": 11,
+  "image": "items/p011.jpg",
+  "source": "Norway_006429.jpg",
+  "cls": "D10",
+  "conf": 0.41,
+  "box_area_frac": 0.0241,
+  "size": "Medium",
+  "system_severity": "Medium",
+  "system_priority": "Medium",
+  "priority_probs": {
+   "Low": 0.299,
+   "Medium": 0.632,
+   "High": 0.069
+  }
+ },
+ {
+  "item": 12,
+  "image": "items/p012.jpg",
+  "source": "Japan_009273.jpg",
+  "cls": "D20",
+  "conf": 0.635,
+  "box_area_frac": 0.0976,
+  "size": "Large",
+  "system_severity": "High",
+  "system_priority": "High",
+  "priority_probs": {
+   "Low": 0.017,
+   "Medium": 0.357,
+   "High": 0.626
+  }
+ },
+ {
+  "item": 13,
+  "image": "items/p013.jpg",
+  "source": "Japan_006742.jpg",
+  "cls": "D20",
+  "conf": 0.57,
+  "box_area_frac": 0.0291,
+  "size": "Medium",
+  "system_severity": "Medium",
+  "system_priority": "Medium",
+  "priority_probs": {
+   "Low": 0.121,
+   "Medium": 0.574,
+   "High": 0.305
+  }
+ },
+ {
+  "item": 14,
+  "image": "items/p014.jpg",
+  "source": "Japan_002110.jpg",
+  "cls": "D20",
+  "conf": 0.633,
+  "box_area_frac": 0.0779,
+  "size": "Large",
+  "system_severity": "High",
+  "system_priority": "High",
+  "priority_probs": {
+   "Low": 0.017,
+   "Medium": 0.357,
+   "High": 0.626
+  }
+ },
+ {
+  "item": 15,
+  "image": "items/p015.jpg",
+  "source": "Japan_010945.jpg",
+  "cls": "D40",
+  "conf": 0.472,
+  "box_area_frac": 0.0099,
+  "size": "Small",
+  "system_severity": "Medium",
+  "system_priority": "Medium",
+  "priority_probs": {
+   "Low": 0.142,
+   "Medium": 0.61,
+   "High": 0.248
+  }
+ },
+ {
+  "item": 16,
+  "image": "items/p016.jpg",
+  "source": "Norway_003900.jpg",
+  "cls": "D00",
+  "conf": 0.424,
+  "box_area_frac": 0.0045,
+  "size": "Small",
+  "system_severity": "Low",
+  "system_priority": "Low",
+  "priority_probs": {
+   "Low": 0.824,
+   "Medium": 0.171,
+   "High": 0.005
+  }
+ },
+ {
+  "item": 17,
+  "image": "items/p017.jpg",
+  "source": "Norway_001008.jpg",
+  "cls": "D10",
+  "conf": 0.535,
+  "box_area_frac": 0.0513,
+  "size": "Large",
+  "system_severity": "Medium",
+  "system_priority": "Medium",
+  "priority_probs": {
+   "Low": 0.121,
+   "Medium": 0.574,
+   "High": 0.305
+  }
+ },
+ {
+  "item": 18,
+  "image": "items/p018.jpg",
+  "source": "United_States_000476.jpg",
+  "cls": "D00",
+  "conf": 0.821,
+  "box_area_frac": 0.0245,
+  "size": "Medium",
+  "system_severity": "Medium",
+  "system_priority": "Medium",
+  "priority_probs": {
+   "Low": 0.466,
+   "Medium": 0.495,
+   "High": 0.039
+  }
+ },
+ {
+  "item": 19,
+  "image": "items/p019.jpg",
+  "source": "Japan_000464.jpg",
+  "cls": "D10",
+  "conf": 0.602,
+  "box_area_frac": 0.0243,
+  "size": "Medium",
+  "system_severity": "Medium",
+  "system_priority": "Medium",
+  "priority_probs": {
+   "Low": 0.299,
+   "Medium": 0.632,
+   "High": 0.069
+  }
+ },
+ {
+  "item": 20,
+  "image": "items/p020.jpg",
+  "source": "India_001493.jpg",
+  "cls": "D40",
+  "conf": 0.621,
+  "box_area_frac": 0.0088,
+  "size": "Small",
+  "system_severity": "Medium",
+  "system_priority": "Medium",
+  "priority_probs": {
+   "Low": 0.142,
+   "Medium": 0.61,
+   "High": 0.248
+  }
+ },
+ {
+  "item": 21,
+  "image": "items/p021.jpg",
+  "source": "India_006862.jpg",
+  "cls": "D00",
+  "conf": 0.594,
+  "box_area_frac": 0.0292,
+  "size": "Medium",
+  "system_severity": "Medium",
+  "system_priority": "Medium",
+  "priority_probs": {
+   "Low": 0.466,
+   "Medium": 0.495,
+   "High": 0.039
+  }
+ },
+ {
+  "item": 22,
+  "image": "items/p022.jpg",
+  "source": "Japan_012442.jpg",
+  "cls": "D10",
+  "conf": 0.448,
+  "box_area_frac": 0.0187,
+  "size": "Medium",
+  "system_severity": "Medium",
+  "system_priority": "Medium",
+  "priority_probs": {
+   "Low": 0.299,
+   "Medium": 0.632,
+   "High": 0.069
+  }
+ },
+ {
+  "item": 23,
+  "image": "items/p023.jpg",
+  "source": "China_MotorBike_001937.jpg",
+  "cls": "D00",
+  "conf": 0.608,
+  "box_area_frac": 0.0224,
+  "size": "Medium",
+  "system_severity": "Medium",
+  "system_priority": "Medium",
+  "priority_probs": {
+   "Low": 0.466,
+   "Medium": 0.495,
+   "High": 0.039
+  }
+ },
+ {
+  "item": 24,
+  "image": "items/p024.jpg",
+  "source": "Japan_009929.jpg",
+  "cls": "D40",
+  "conf": 0.755,
+  "box_area_frac": 0.0041,
+  "size": "Small",
+  "system_severity": "Medium",
+  "system_priority": "Medium",
+  "priority_probs": {
+   "Low": 0.142,
+   "Medium": 0.61,
+   "High": 0.248
+  }
+ },
+ {
+  "item": 25,
+  "image": "items/p025.jpg",
+  "source": "China_Drone_001739.jpg",
+  "cls": "D20",
+  "conf": 0.759,
+  "box_area_frac": 0.0122,
+  "size": "Medium",
+  "system_severity": "Medium",
+  "system_priority": "Medium",
+  "priority_probs": {
+   "Low": 0.121,
+   "Medium": 0.574,
+   "High": 0.305
+  }
+ },
+ {
+  "item": 26,
+  "image": "items/p026.jpg",
+  "source": "Japan_004485.jpg",
+  "cls": "D40",
+  "conf": 0.708,
+  "box_area_frac": 0.0069,
+  "size": "Small",
+  "system_severity": "Medium",
+  "system_priority": "Medium",
+  "priority_probs": {
+   "Low": 0.142,
+   "Medium": 0.61,
+   "High": 0.248
+  }
+ },
+ {
+  "item": 27,
+  "image": "items/p027.jpg",
+  "source": "Japan_001287.jpg",
+  "cls": "D20",
+  "conf": 0.722,
+  "box_area_frac": 0.0406,
+  "size": "Medium",
+  "system_severity": "Medium",
+  "system_priority": "Medium",
+  "priority_probs": {
+   "Low": 0.121,
+   "Medium": 0.574,
+   "High": 0.305
+  }
+ },
+ {
+  "item": 28,
+  "image": "items/p028.jpg",
+  "source": "China_MotorBike_000847.jpg",
+  "cls": "D00",
+  "conf": 0.756,
+  "box_area_frac": 0.0068,
+  "size": "Small",
+  "system_severity": "Low",
+  "system_priority": "Low",
+  "priority_probs": {
+   "Low": 0.824,
+   "Medium": 0.171,
+   "High": 0.005
+  }
+ },
+ {
+  "item": 29,
+  "image": "items/p029.jpg",
+  "source": "India_009856.jpg",
+  "cls": "D40",
+  "conf": 0.443,
+  "box_area_frac": 0.0044,
+  "size": "Small",
+  "system_severity": "Medium",
+  "system_priority": "Medium",
+  "priority_probs": {
+   "Low": 0.142,
+   "Medium": 0.61,
+   "High": 0.248
+  }
+ },
+ {
+  "item": 30,
+  "image": "items/p030.jpg",
+  "source": "United_States_004583.jpg",
+  "cls": "D10",
+  "conf": 0.359,
+  "box_area_frac": 0.0097,
+  "size": "Small",
+  "system_severity": "Low",
+  "system_priority": "Low",
+  "priority_probs": {
+   "Low": 0.721,
+   "Medium": 0.265,
+   "High": 0.014
+  }
+ },
+ {
+  "item": 31,
+  "image": "items/p031.jpg",
+  "source": "China_Drone_001813.jpg",
+  "cls": "D00",
+  "conf": 0.576,
+  "box_area_frac": 0.0412,
+  "size": "Medium",
+  "system_severity": "Medium",
+  "system_priority": "Medium",
+  "priority_probs": {
+   "Low": 0.466,
+   "Medium": 0.495,
+   "High": 0.039
+  }
+ },
+ {
+  "item": 32,
+  "image": "items/p032.jpg",
+  "source": "Japan_011849.jpg",
+  "cls": "D20",
+  "conf": 0.622,
+  "box_area_frac": 0.2812,
+  "size": "Large",
+  "system_severity": "High",
+  "system_priority": "High",
+  "priority_probs": {
+   "Low": 0.017,
+   "Medium": 0.357,
+   "High": 0.626
+  }
+ },
+ {
+  "item": 33,
+  "image": "items/p033.jpg",
+  "source": "India_006212.jpg",
+  "cls": "D20",
+  "conf": 0.381,
+  "box_area_frac": 0.0907,
+  "size": "Large",
+  "system_severity": "High",
+  "system_priority": "High",
+  "priority_probs": {
+   "Low": 0.017,
+   "Medium": 0.357,
+   "High": 0.626
+  }
+ },
+ {
+  "item": 34,
+  "image": "items/p034.jpg",
+  "source": "Japan_005875.jpg",
+  "cls": "D20",
+  "conf": 0.812,
+  "box_area_frac": 0.3289,
+  "size": "Large",
+  "system_severity": "High",
+  "system_priority": "High",
+  "priority_probs": {
+   "Low": 0.017,
+   "Medium": 0.357,
+   "High": 0.626
+  }
+ },
+ {
+  "item": 35,
+  "image": "items/p035.jpg",
+  "source": "Norway_002422.jpg",
+  "cls": "D00",
+  "conf": 0.568,
+  "box_area_frac": 0.0005,
+  "size": "Small",
+  "system_severity": "Low",
+  "system_priority": "Low",
+  "priority_probs": {
+   "Low": 0.824,
+   "Medium": 0.171,
+   "High": 0.005
+  }
+ },
+ {
+  "item": 36,
+  "image": "items/p036.jpg",
+  "source": "United_States_003828.jpg",
+  "cls": "D00",
+  "conf": 0.53,
+  "box_area_frac": 0.0337,
+  "size": "Medium",
+  "system_severity": "Medium",
+  "system_priority": "Medium",
+  "priority_probs": {
+   "Low": 0.466,
+   "Medium": 0.495,
+   "High": 0.039
+  }
+ },
+ {
+  "item": 37,
+  "image": "items/p037.jpg",
+  "source": "India_005704.jpg",
+  "cls": "D40",
+  "conf": 0.578,
+  "box_area_frac": 0.0063,
+  "size": "Small",
+  "system_severity": "Medium",
+  "system_priority": "Medium",
+  "priority_probs": {
+   "Low": 0.142,
+   "Medium": 0.61,
+   "High": 0.248
+  }
+ },
+ {
+  "item": 38,
+  "image": "items/p038.jpg",
+  "source": "Japan_004601.jpg",
+  "cls": "D40",
+  "conf": 0.385,
+  "box_area_frac": 0.0038,
+  "size": "Small",
+  "system_severity": "Medium",
+  "system_priority": "Medium",
+  "priority_probs": {
+   "Low": 0.142,
+   "Medium": 0.61,
+   "High": 0.248
+  }
+ },
+ {
+  "item": 39,
+  "image": "items/p039.jpg",
+  "source": "Japan_008520.jpg",
+  "cls": "D40",
+  "conf": 0.655,
+  "box_area_frac": 0.0136,
+  "size": "Medium",
+  "system_severity": "High",
+  "system_priority": "High",
+  "priority_probs": {
+   "Low": 0.024,
+   "Medium": 0.372,
+   "High": 0.604
+  }
+ },
+ {
+  "item": 40,
+  "image": "items/p040.jpg",
+  "source": "United_States_004646.jpg",
+  "cls": "D10",
+  "conf": 0.501,
+  "box_area_frac": 0.0196,
+  "size": "Medium",
+  "system_severity": "Medium",
+  "system_priority": "Medium",
+  "priority_probs": {
+   "Low": 0.299,
+   "Medium": 0.632,
+   "High": 0.069
+  }
+ },
+ {
+  "item": 41,
+  "image": "items/p041.jpg",
+  "source": "Japan_006146.jpg",
+  "cls": "D00",
+  "conf": 0.516,
+  "box_area_frac": 0.0043,
+  "size": "Small",
+  "system_severity": "Low",
+  "system_priority": "Low",
+  "priority_probs": {
+   "Low": 0.824,
+   "Medium": 0.171,
+   "High": 0.005
+  }
+ },
+ {
+  "item": 42,
+  "image": "items/p042.jpg",
+  "source": "Japan_011645.jpg",
+  "cls": "D20",
+  "conf": 0.798,
+  "box_area_frac": 0.1154,
+  "size": "Large",
+  "system_severity": "High",
+  "system_priority": "High",
+  "priority_probs": {
+   "Low": 0.017,
+   "Medium": 0.357,
+   "High": 0.626
+  }
+ },
+ {
+  "item": 43,
+  "image": "items/p043.jpg",
+  "source": "Japan_009199.jpg",
+  "cls": "D40",
+  "conf": 0.519,
+  "box_area_frac": 0.0112,
+  "size": "Medium",
+  "system_severity": "High",
+  "system_priority": "High",
+  "priority_probs": {
+   "Low": 0.024,
+   "Medium": 0.372,
+   "High": 0.604
+  }
+ },
+ {
+  "item": 44,
+  "image": "items/p044.jpg",
+  "source": "Norway_002530.jpg",
+  "cls": "D40",
+  "conf": 0.388,
+  "box_area_frac": 0.0003,
+  "size": "Small",
+  "system_severity": "Medium",
+  "system_priority": "Medium",
+  "priority_probs": {
+   "Low": 0.142,
+   "Medium": 0.61,
+   "High": 0.248
+  }
+ },
+ {
+  "item": 45,
+  "image": "items/p045.jpg",
+  "source": "Japan_008000.jpg",
+  "cls": "D10",
+  "conf": 0.664,
+  "box_area_frac": 0.013,
+  "size": "Medium",
+  "system_severity": "Medium",
+  "system_priority": "Medium",
+  "priority_probs": {
+   "Low": 0.299,
+   "Medium": 0.632,
+   "High": 0.069
+  }
+ },
+ {
+  "item": 46,
+  "image": "items/p046.jpg",
+  "source": "United_States_000224.jpg",
+  "cls": "D00",
+  "conf": 0.693,
+  "box_area_frac": 0.0684,
+  "size": "Large",
+  "system_severity": "Medium",
+  "system_priority": "Medium",
+  "priority_probs": {
+   "Low": 0.184,
+   "Medium": 0.659,
+   "High": 0.157
+  }
+ },
+ {
+  "item": 47,
+  "image": "items/p047.jpg",
+  "source": "China_Drone_002046.jpg",
+  "cls": "D00",
+  "conf": 0.315,
+  "box_area_frac": 0.0229,
+  "size": "Medium",
+  "system_severity": "Medium",
+  "system_priority": "Medium",
+  "priority_probs": {
+   "Low": 0.466,
+   "Medium": 0.495,
+   "High": 0.039
+  }
+ },
+ {
+  "item": 48,
+  "image": "items/p048.jpg",
+  "source": "China_MotorBike_000321.jpg",
+  "cls": "D10",
+  "conf": 0.634,
+  "box_area_frac": 0.0105,
+  "size": "Medium",
+  "system_severity": "Medium",
+  "system_priority": "Medium",
+  "priority_probs": {
+   "Low": 0.299,
+   "Medium": 0.632,
+   "High": 0.069
+  }
+ },
+ {
+  "item": 49,
+  "image": "items/p049.jpg",
+  "source": "Japan_003119.jpg",
+  "cls": "D00",
+  "conf": 0.53,
+  "box_area_frac": 0.0355,
+  "size": "Medium",
+  "system_severity": "Medium",
+  "system_priority": "Medium",
+  "priority_probs": {
+   "Low": 0.466,
+   "Medium": 0.495,
+   "High": 0.039
+  }
+ },
+ {
+  "item": 50,
+  "image": "items/p050.jpg",
+  "source": "United_States_002162.jpg",
+  "cls": "D40",
+  "conf": 0.549,
+  "box_area_frac": 0.0024,
+  "size": "Small",
+  "system_severity": "Medium",
+  "system_priority": "Medium",
+  "priority_probs": {
+   "Low": 0.142,
+   "Medium": 0.61,
+   "High": 0.248
+  }
+ },
+ {
+  "item": 51,
+  "image": "items/p051.jpg",
+  "source": "United_States_003979.jpg",
+  "cls": "D10",
+  "conf": 0.55,
+  "box_area_frac": 0.0067,
+  "size": "Small",
+  "system_severity": "Low",
+  "system_priority": "Low",
+  "priority_probs": {
+   "Low": 0.721,
+   "Medium": 0.265,
+   "High": 0.014
+  }
+ },
+ {
+  "item": 52,
+  "image": "items/p052.jpg",
+  "source": "United_States_000739.jpg",
+  "cls": "D10",
+  "conf": 0.709,
+  "box_area_frac": 0.0125,
+  "size": "Medium",
+  "system_severity": "Medium",
+  "system_priority": "Medium",
+  "priority_probs": {
+   "Low": 0.299,
+   "Medium": 0.632,
+   "High": 0.069
+  }
+ },
+ {
+  "item": 53,
+  "image": "items/p053.jpg",
+  "source": "United_States_004029.jpg",
+  "cls": "D10",
+  "conf": 0.46,
+  "box_area_frac": 0.0139,
+  "size": "Medium",
+  "system_severity": "Medium",
+  "system_priority": "Medium",
+  "priority_probs": {
+   "Low": 0.299,
+   "Medium": 0.632,
+   "High": 0.069
+  }
+ },
+ {
+  "item": 54,
+  "image": "items/p054.jpg",
+  "source": "Japan_008985.jpg",
+  "cls": "D10",
+  "conf": 0.664,
+  "box_area_frac": 0.0095,
+  "size": "Small",
+  "system_severity": "Low",
+  "system_priority": "Low",
+  "priority_probs": {
+   "Low": 0.721,
+   "Medium": 0.265,
+   "High": 0.014
+  }
+ },
+ {
+  "item": 55,
+  "image": "items/p055.jpg",
+  "source": "United_States_000057.jpg",
+  "cls": "D00",
+  "conf": 0.559,
+  "box_area_frac": 0.0216,
+  "size": "Medium",
+  "system_severity": "Medium",
+  "system_priority": "Medium",
+  "priority_probs": {
+   "Low": 0.466,
+   "Medium": 0.495,
+   "High": 0.039
+  }
+ },
+ {
+  "item": 56,
+  "image": "items/p056.jpg",
+  "source": "Japan_007614.jpg",
+  "cls": "D40",
+  "conf": 0.343,
+  "box_area_frac": 0.0206,
+  "size": "Medium",
+  "system_severity": "High",
+  "system_priority": "High",
+  "priority_probs": {
+   "Low": 0.024,
+   "Medium": 0.372,
+   "High": 0.604
+  }
+ },
+ {
+  "item": 57,
+  "image": "items/p057.jpg",
+  "source": "India_001015.jpg",
+  "cls": "D20",
+  "conf": 0.309,
+  "box_area_frac": 0.1997,
+  "size": "Large",
+  "system_severity": "High",
+  "system_priority": "High",
+  "priority_probs": {
+   "Low": 0.017,
+   "Medium": 0.357,
+   "High": 0.626
+  }
+ },
+ {
+  "item": 58,
+  "image": "items/p058.jpg",
+  "source": "India_001680.jpg",
+  "cls": "D40",
+  "conf": 0.426,
+  "box_area_frac": 0.004,
+  "size": "Small",
+  "system_severity": "Medium",
+  "system_priority": "Medium",
+  "priority_probs": {
+   "Low": 0.142,
+   "Medium": 0.61,
+   "High": 0.248
+  }
+ },
+ {
+  "item": 59,
+  "image": "items/p059.jpg",
+  "source": "China_Drone_001556.jpg",
+  "cls": "D00",
+  "conf": 0.704,
+  "box_area_frac": 0.0552,
+  "size": "Large",
+  "system_severity": "Medium",
+  "system_priority": "Medium",
+  "priority_probs": {
+   "Low": 0.184,
+   "Medium": 0.659,
+   "High": 0.157
+  }
+ },
+ {
+  "item": 60,
+  "image": "items/p060.jpg",
+  "source": "Japan_012062.jpg",
+  "cls": "D40",
+  "conf": 0.372,
+  "box_area_frac": 0.0045,
+  "size": "Small",
+  "system_severity": "Medium",
+  "system_priority": "Medium",
+  "priority_probs": {
+   "Low": 0.142,
+   "Medium": 0.61,
+   "High": 0.248
+  }
+ }
+]

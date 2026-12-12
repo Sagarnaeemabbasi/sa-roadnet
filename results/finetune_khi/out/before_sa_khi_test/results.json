@@ -1,0 +1,64 @@
+{
+  "n_images": 3,
+  "n_detections": 3,
+  "baseline": {
+    "reported": 0,
+    "coverage": 0.0,
+    "precision": null,
+    "ece_conf": 0.797638143102328,
+    "aurc_conf": 0.0,
+    "realised_utility_if_dropped_counts_as_defer": 2.0
+  },
+  "self_aware": {
+    "full": {
+      "reported": 0,
+      "coverage": 0.0,
+      "precision": null,
+      "errors_caught": 0.0,
+      "deferred_share": 1.0,
+      "ece_reliability": 0.8046724374678648,
+      "aurc_reliability": 0.0,
+      "realised_utility": 2.0
+    },
+    "minus_proto_self": {
+      "reported": 0,
+      "coverage": 0.0,
+      "precision": null,
+      "errors_caught": 0.0,
+      "deferred_share": 1.0,
+      "ece_reliability": 0.8055989323522734,
+      "aurc_reliability": 0.0,
+      "realised_utility": 2.0
+    },
+    "minus_entropy": {
+      "reported": 0,
+      "coverage": 0.0,
+      "precision": null,
+      "errors_caught": 0.0,
+      "deferred_share": 1.0,
+      "ece_reliability": 0.8322230333187122,
+      "aurc_reliability": 0.0,
+      "realised_utility": 2.0
+    },
+    "minus_surprise": {
+      "reported": 0,
+      "coverage": 0.0,
+      "precision": null,
+      "errors_caught": 0.0,
+      "deferred_share": 1.0,
+      "ece_reliability": 0.7898067290213997,
+      "aurc_reliability": 0.0,
+      "realised_utility": 2.0
+    },
+    "minus_analyzer": {
+      "reported": 0,
+      "coverage": 0.0,
+      "precision": null,
+      "errors_caught": 0.0,
+      "deferred_share": 1.0,
+      "ece_reliability": 0.803839670242918,
+      "aurc_reliability": 0.0,
+      "realised_utility": 2.0
+    }
+  }
+}

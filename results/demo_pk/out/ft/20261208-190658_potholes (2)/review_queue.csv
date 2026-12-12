@@ -1,0 +1,4 @@
+item_id,cls,reliability_score,priority,image,correct,true_cls,true_priority,note
+20261208-190658_potholes (2)_0,D40,0.103,Medium,/tmp/sa/outputs/20261208-190658_potholes (2)/items/track_000.jpg,,,,
+20261208-190658_potholes (2)_1,D40,0.531,Medium,/tmp/sa/outputs/20261208-190658_potholes (2)/items/track_001.jpg,,,,
+20261208-190658_potholes (2)_2,D40,0.103,Medium,/tmp/sa/outputs/20261208-190658_potholes (2)/items/track_002.jpg,,,,

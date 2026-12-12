@@ -1,0 +1,33 @@
+{
+ "device": "cpu",
+ "cpu": "Intel64 Family 6 Model 142 Stepping 12, GenuineIntel",
+ "threads": 2,
+ "frame_hw": [
+  540,
+  960
+ ],
+ "imgsz": 640,
+ "mc_passes": 8,
+ "tta": true,
+ "frames": 10,
+ "weights": "results/size_m/out/best.pt",
+ "plain_yolo": {
+  "ms_per_frame": 728.3,
+  "fps": 1.37,
+  "ms_p90": 815.5,
+  "n": 20
+ },
+ "sa_detector_mc_tta": {
+  "ms_per_frame": 14664.5,
+  "fps": 0.07,
+  "ms_p90": 21004.7,
+  "n": 20
+ },
+ "full_frame_analysis": {
+  "ms_per_frame": 16697.9,
+  "fps": 0.06,
+  "ms_p90": 25638.5,
+  "n": 20
+ },
+ "mean_detections_per_frame": 1.4
+}
