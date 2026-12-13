@@ -14,7 +14,8 @@ network) and Friston (surprise: the system notices roads unlike its training dat
 
 | Deliverable | Where |
 |---|---|
-| Project report (13 pages, PDF) | `report/SA-RoadNet_Report.pdf` (built by `report/make_report.py`) |
+| Project report, IEEE conference format (4 pages, PDF) | `report/SA-RoadNet_IEEE_Paper.pdf` |
+| Extended technical report (13 pages, PDF) | `report/SA-RoadNet_Report.pdf` |
 | Demo videos (detector boxes on real roads) | `demo_videos/` (best: `potholes_3_demo.mp4`) |
 | Source code | `sa_roadnet/` (package), `scripts/` (training, tuning, evaluation, data preparation), `kaggle/` (GPU runs) |
 | Trained models | `weights/` (installed system), `weights/original_640/`, `results/finetune_khi/out/best.pt` |

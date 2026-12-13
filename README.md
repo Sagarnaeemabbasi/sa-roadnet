@@ -1,7 +1,7 @@
 # SA-RoadNet
 
 Self-aware road damage detection and repair prioritisation (Advanced AI project, FAST-NUCES Karachi).
-**Submission overview: [SUBMISSION.md](SUBMISSION.md)** - report: `report/SA-RoadNet_Report.pdf`, demo videos: `demo_videos/`.
+**Submission overview: [SUBMISSION.md](SUBMISSION.md)** - paper (IEEE format): `report/SA-RoadNet_IEEE_Paper.pdf`, extended report: `report/SA-RoadNet_Report.pdf`, demo videos: `demo_videos/`.
 YOLOv8 finds road damage in a video; a Bayesian Network judges how reliable each detection is,
 chooses **Report / Re-check / Defer to human**, and ranks reported damage by **repair priority**.
 It also flags **stretches of road it could not inspect reliably** (night, blur, haze, compression).
@@ -32,7 +32,7 @@ Model sizes (same pipeline, fixed GPU budget): test mAP50 YOLOv8n 0.547, **s 0.6
 
 At equal coverage the ranking equals a tuned confidence threshold (0.818 vs 0.814): the gain on
 clean data is calibration and an automatic operating point. Details: `results/full_v4/SUMMARY.md`,
-`results/robust_v1/SUMMARY.md`; project report: `report/SA-RoadNet_Report.pdf`.
+`results/robust_v1/SUMMARY.md`; paper: `report/SA-RoadNet_IEEE_Paper.pdf`; extended report: `report/SA-RoadNet_Report.pdf`.
 
 ## Run it on your own PC
 
